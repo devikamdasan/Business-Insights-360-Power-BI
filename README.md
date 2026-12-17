@@ -22,7 +22,6 @@ An interactive Power BI business intelligence project designed to analyze busine
 - Business KPI visualization.
 
 ## Project Files
-- Power BI Dashboard: `(https://app.powerbi.com/view?r=eyJrIjoiNWMwMTU0ZTYtMjBlYi00ZDNiLTg2MjItYzA1ZjY5MmM5M2E0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)`
-
+- **Power BI Dashboard:** [View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNWMwMTU0ZTYtMjBlYi00ZDNiLTg2MjItYzA1ZjY5MmM5M2E0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 ## Skills Demonstrated
 Power BI | DAX | Power Query | Data Modelling | Business Intelligence | Data Visualization | KPI Analysis
